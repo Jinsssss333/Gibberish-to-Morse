@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morse Code Translator</title>
+    <link href="style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Gibberish to Morse</h1>
+            <p>Enter text to hear it translated into Morse code.</p>
+        </div>
+        <div>
+            <label for="text-input" class="label">Your Text</label>
+            <textarea id="text-input" rows="4" class="input-area" placeholder="Type or paste your sentence here..."></textarea>
+        </div>
+        <div class="controls">
+            <button id="translate-btn" class="button button-blue">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+                Translate & Play
+            </button>
+            <button id="stop-btn" class="button button-red">
+                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h12v12H6z"></path></svg>
+                Stop Sound
+            </button>
+        </div>
+        <div>
+            <h2 class="output-title">Morse Code Output:</h2>
+            <div id="morse-output" class="output-box" aria-live="polite"></div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.7.77/Tone.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
